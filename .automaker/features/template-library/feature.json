@@ -1,0 +1,15 @@
+{
+  "id": "template-library",
+  "category": "Core",
+  "title": "PM Template Library",
+  "description": "Create library of PM templates for PRDs, user stories, sprint planning, and retrospectives with customization",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "moderate",
+  "dependencies": [
+    "prd-generator",
+    "pm-knowledge-base"
+  ],
+  "createdAt": "2026-01-15T04:18:18.042Z",
+  "updatedAt": "2026-01-15T04:18:18.042Z"
+}

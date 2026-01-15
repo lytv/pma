@@ -1,0 +1,14 @@
+{
+  "id": "metrics-advisor",
+  "category": "Core",
+  "title": "Product Metrics Advisor",
+  "description": "Implement agent that recommends KPIs, tracking plans, and analytics setup based on product type and stage",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "moderate",
+  "dependencies": [
+    "crewai-multi-agent"
+  ],
+  "createdAt": "2026-01-15T04:18:18.036Z",
+  "updatedAt": "2026-01-15T04:18:18.036Z"
+}

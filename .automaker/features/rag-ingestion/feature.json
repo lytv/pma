@@ -1,0 +1,18 @@
+{
+  "id": "rag-ingestion",
+  "category": "AI/ML",
+  "title": "RAG Document Ingestion Pipeline",
+  "description": "Build pipeline to ingest PM documents, chunk them, generate embeddings, and store in FAISS",
+  "status": "in_progress",
+  "priority": 1,
+  "complexity": "moderate",
+  "dependencies": [
+    "faiss-vector-db",
+    "llm-client-claude"
+  ],
+  "createdAt": "2026-01-15T04:18:18.030Z",
+  "updatedAt": "2026-01-15T04:37:45.879Z",
+  "branchName": "master",
+  "descriptionHistory": [],
+  "startedAt": "2026-01-15T04:37:45.432Z"
+}

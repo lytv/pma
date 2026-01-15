@@ -1,0 +1,14 @@
+{
+  "id": "data-backup",
+  "category": "Infrastructure",
+  "title": "Data Backup & Recovery",
+  "description": "Implement automated database backups, disaster recovery procedures, and data retention policies",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "moderate",
+  "dependencies": [
+    "database-schema"
+  ],
+  "createdAt": "2026-01-15T04:18:18.041Z",
+  "updatedAt": "2026-01-15T04:18:18.041Z"
+}

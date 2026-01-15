@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project_specification>
+  <project_name>PM Agent</project_name>
+
+  <overview>
+    PM Agent is an AI-powered Product Management Assistant designed to automate routine PM tasks and provide data-driven insights. The system uses a multi-agent architecture combined with RAG (Retrieval-Augmented Generation) to help Product Managers with user story generation, feature prioritization, PRD creation, competitive research, and stakeholder communication. Key value propositions include reducing 80% of documentation time, providing data-driven decisions using frameworks like RICE and MoSCoW, maintaining a continuously learning knowledge base of PM best practices, and seamless integration with existing PM tools like Jira, Notion, and Linear. The system targets Junior PMs, Solo/Startup PMs, and Tech Leads transitioning to PM roles, focusing on automating routine tasks while providing expert-level guidance grounded in real-world PM methodologies and case studies.
+  </overview>
+
+  <technology_stack>
+    <technology>LangChain</technology>
+    <technology>CrewAI</technology>
+    <technology>FAISS (MVP) / Qdrant (Scale)</technology>
+    <technology>Claude API (Primary LLM)</technology>
+    <technology>GPT-4o (Fallback LLM)</technology>
+    <technology>Python FastAPI</technology>
+    <technology>Next.js</technology>
+    <technology>TailwindCSS</technology>
+    <technology>LangChain ConversationBuffer (Memory)</technology>
+    <technology>REST API</technology>
+    <technology>OAuth 2.0 (for tool integrations)</technology>
+    <technology>TypeScript</technology>
+    <technology>Async/Await for concurrent processing</technology>
+    <technology>OpenAPI/Swagger</technology>
+  </technology_stack>
+
+  <core_capabilities>
+    <capability>User Story Generator: Convert feature ideas into formatted user stories with acceptance criteria</capability>
+    <capability>Feature Prioritizer: Score and rank backlog items using RICE, MoSCoW, and Kano frameworks</capability>
+    <capability>PRD Assistant: Generate structured Product Requirement Documents from rough requirements</capability>
+    <capability>Competitive Research: Analyze competitor landscapes and create comparison matrices</capability>
+    <capability>Stakeholder Communication: Translate technical details into executive-friendly summaries</capability>
+    <capability>Metrics Advisor: Recommend KPIs and tracking plans based on product type</capability>
+    <capability>Chat Interface: Conversational UI for natural language interactions</capability>
+    <capability>Tool Integrations: Seamless two-way sync with Jira, Notion, Linear</capability>
+    <capability>RAG Knowledge Base: Curated PM best practices and methodologies for grounded responses</capability>
+    <capability>Project Memory: Context retention across sessions for consistent recommendations</capability>
+  </core_capabilities>
+
+  <implemented_features>
+
+  </implemented_features>
+
+  <additional_requirements>
+    <requirement>Python 3.11+</requirement>
+    <requirement>Node.js 18+ and npm/pnpm</requirement>
+    <requirement>Minimum 8GB RAM for local FAISS (MVP)</requirement>
+    <requirement>Production deployment requires self-hosted Qdrant or cloud vector DB</requirement>
+    <requirement>API keys required: Claude API (primary), OpenAI API (fallback)</requirement>
+    <requirement>OAuth credentials needed for Jira/Notion/Linear integrations</requirement>
+    <requirement>SOC2 compliance path required for enterprise deployment</requirement>
+    <requirement>PostgreSQL or similar for user data and conversation history</requirement>
+    <requirement>Redis for caching and session management (production)</requirement>
+    <requirement>Docker support for containerized deployment</requirement>
+    <requirement>Minimum 2 CPU cores, 4GB RAM for production hosting</requirement>
+    <requirement>Internet connection required for LLM API calls and RAG retrieval</requirement>
+  </additional_requirements>
+
+  <development_guidelines>
+    <guideline>Follow PEP 8 for Python code style</guideline>
+    <guideline>Use type hints for all Python functions and classes</guideline>
+    <guideline>Implement async/await for all I/O-bound operations</guideline>
+    <guideline>Use Pydantic models for request/response validation</guideline>
+    <guideline>Write unit tests with pytest (minimum 80% coverage)</guideline>
+    <guideline>Follow conventional commits for git history</guideline>
+    <guideline>Document all API endpoints with OpenAPI/Swagger</guideline>
+    <guideline>Use environment variables for all configuration (12-factor app)</guideline>
+    <guideline>Implement proper error handling with structured error responses</guideline>
+    <guideline>Log all requests and agent decisions for audit trail</guideline>
+    <guideline>Use LangChain Expression Language for agent chains</guideline>
+    <guideline>Implement rate limiting and request throttling</guideline>
+    <guideline>Follow security best practices for OAuth token storage</guideline>
+    <guideline>Use FAISS for MVP, migrate to Qdrant for production scale</guideline>
+    <guideline>Implement prompt versioning for A/B testing and optimization</guideline>
+  </development_guidelines>
+
+  <implementation_roadmap>
+    <phase>
+      <name>Discovery &amp; Design</name>
+      <status>completed</status>
+      <description>Requirements gathering, user research, technical architecture design, and PRD creation</description>
+    </phase>
+    <phase>
+      <name>Phase 1: MVP</name>
+      <status>pending</status>
+      <description>Build core chat interface, user story generator, feature prioritizer with RICE scoring, and FAISS-based RAG foundation with 50 curated PM documents</description>
+    </phase>
+    <phase>
+      <name>Beta Testing</name>
+      <status>pending</status>
+      <description>Deploy to 20 beta users, collect feedback, measure task completion rate (target &gt;70%), achieve NPS &gt;30</description>
+    </phase>
+    <phase>
+      <name>Phase 2: Enhancement</name>
+      <status>pending</status>
+      <description>Implement multi-agent system with specialized sub-agents, add Jira and Linear integrations, PRD generation, competitive research agent with web search, and MLOps foundation</description>
+    </phase>
+    <phase>
+      <name>Phase 3: Scale</name>
+      <status>pending</status>
+      <description>Add enterprise features (SSO, team workspaces, audit logs), advanced RAG with company-specific knowledge, model fine-tuning, VS Code extension, Slack bot, and full evaluation framework</description>
+    </phase>
+  </implementation_roadmap>
+</project_specification>

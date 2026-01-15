@@ -1,0 +1,14 @@
+{
+  "id": "kano-analysis",
+  "category": "Core",
+  "title": "Kano Model Analysis",
+  "description": "Implement Kano model for feature prioritization based on customer satisfaction and implementation difficulty",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "complex",
+  "dependencies": [
+    "moscow-prioritization"
+  ],
+  "createdAt": "2026-01-15T04:18:18.032Z",
+  "updatedAt": "2026-01-15T04:18:18.032Z"
+}

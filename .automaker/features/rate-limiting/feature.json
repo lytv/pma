@@ -1,0 +1,15 @@
+{
+  "id": "rate-limiting",
+  "category": "Infrastructure",
+  "title": "API Rate Limiting & Throttling",
+  "description": "Implement rate limiting per user, IP-based throttling, and usage quotas with proper error responses",
+  "status": "backlog",
+  "priority": 2,
+  "complexity": "simple",
+  "dependencies": [
+    "auth-system",
+    "redis-cache"
+  ],
+  "createdAt": "2026-01-15T04:18:18.033Z",
+  "updatedAt": "2026-01-15T04:18:18.033Z"
+}

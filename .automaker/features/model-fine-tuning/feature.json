@@ -1,0 +1,15 @@
+{
+  "id": "model-fine-tuning",
+  "category": "AI/ML",
+  "title": "LLM Fine-tuning Pipeline",
+  "description": "Implement pipeline for fine-tuning language models on PM-specific data for improved accuracy",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "complex",
+  "dependencies": [
+    "qdrant-migration",
+    "pm-knowledge-base"
+  ],
+  "createdAt": "2026-01-15T04:18:18.038Z",
+  "updatedAt": "2026-01-15T04:18:18.038Z"
+}

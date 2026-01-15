@@ -1,0 +1,14 @@
+{
+  "id": "deployment-docker",
+  "category": "Infrastructure",
+  "title": "Docker Containerization",
+  "description": "Create Docker images for backend and frontend with multi-stage builds, environment-specific configs",
+  "status": "backlog",
+  "priority": 2,
+  "complexity": "moderate",
+  "dependencies": [
+    "project-setup"
+  ],
+  "createdAt": "2026-01-15T04:18:18.040Z",
+  "updatedAt": "2026-01-15T04:18:18.040Z"
+}

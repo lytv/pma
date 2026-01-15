@@ -1,0 +1,14 @@
+{
+  "id": "user-preferences",
+  "category": "Core",
+  "title": "User Preferences & Customization",
+  "description": "Allow users to customize their experience including AI model selection, response format, and notification settings",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "simple",
+  "dependencies": [
+    "chat-interface"
+  ],
+  "createdAt": "2026-01-15T04:18:18.043Z",
+  "updatedAt": "2026-01-15T04:18:18.043Z"
+}

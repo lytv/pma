@@ -1,0 +1,14 @@
+{
+  "id": "qdrant-migration",
+  "category": "Infrastructure",
+  "title": "Qdrant Vector Database Migration",
+  "description": "Migrate from FAISS to Qdrant for production scalability with clustering and sharding support",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "complex",
+  "dependencies": [
+    "faiss-vector-db"
+  ],
+  "createdAt": "2026-01-15T04:18:18.037Z",
+  "updatedAt": "2026-01-15T04:18:18.037Z"
+}

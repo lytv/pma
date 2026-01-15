@@ -1,0 +1,17 @@
+{
+  "id": "rag-retrieval",
+  "category": "AI/ML",
+  "title": "RAG Retrieval System",
+  "description": "Implement semantic search to retrieve relevant PM documents based on user queries with context window management",
+  "status": "in_progress",
+  "priority": 1,
+  "complexity": "moderate",
+  "dependencies": [
+    "rag-ingestion"
+  ],
+  "createdAt": "2026-01-15T04:18:18.030Z",
+  "updatedAt": "2026-01-15T04:37:46.386Z",
+  "branchName": "master",
+  "descriptionHistory": [],
+  "startedAt": "2026-01-15T04:37:46.179Z"
+}

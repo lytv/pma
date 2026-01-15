@@ -1,0 +1,15 @@
+{
+  "id": "llm-client-claude",
+  "category": "AI/ML",
+  "title": "Claude API Integration",
+  "description": "Implement Claude API client with async/await, error handling, retry logic, and response streaming",
+  "status": "verified",
+  "priority": 1,
+  "complexity": "moderate",
+  "dependencies": [],
+  "createdAt": "2026-01-15T04:18:18.029Z",
+  "updatedAt": "2026-01-15T04:30:22.282Z",
+  "branchName": "master",
+  "descriptionHistory": [],
+  "startedAt": "2026-01-15T04:20:18.871Z"
+}

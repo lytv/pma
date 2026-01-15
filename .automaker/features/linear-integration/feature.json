@@ -1,0 +1,15 @@
+{
+  "id": "linear-integration",
+  "category": "Integrations",
+  "title": "Linear OAuth Integration",
+  "description": "Add Linear integration for syncing issues, projects, and milestones with automatic story creation",
+  "status": "backlog",
+  "priority": 2,
+  "complexity": "complex",
+  "dependencies": [
+    "auth-system",
+    "jira-integration"
+  ],
+  "createdAt": "2026-01-15T04:18:18.035Z",
+  "updatedAt": "2026-01-15T04:18:18.035Z"
+}

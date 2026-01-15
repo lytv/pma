@@ -1,0 +1,16 @@
+{
+  "id": "dashboard-analytics",
+  "category": "UI",
+  "title": "Analytics Dashboard",
+  "description": "Build dashboard showing feature prioritization scores, usage metrics, agent performance, and user engagement",
+  "status": "backlog",
+  "priority": 2,
+  "complexity": "moderate",
+  "dependencies": [
+    "rice-scoring",
+    "moscow-prioritization",
+    "structured-logging"
+  ],
+  "createdAt": "2026-01-15T04:18:18.037Z",
+  "updatedAt": "2026-01-15T04:18:18.037Z"
+}

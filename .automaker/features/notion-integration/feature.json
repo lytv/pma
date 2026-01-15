@@ -1,0 +1,15 @@
+{
+  "id": "notion-integration",
+  "category": "Integrations",
+  "title": "Notion OAuth Integration",
+  "description": "Connect Notion for syncing PRDs, meeting notes, and documentation with automatic page creation",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "complex",
+  "dependencies": [
+    "auth-system",
+    "linear-integration"
+  ],
+  "createdAt": "2026-01-15T04:18:18.035Z",
+  "updatedAt": "2026-01-15T04:18:18.035Z"
+}

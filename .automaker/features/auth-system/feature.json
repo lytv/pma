@@ -1,0 +1,17 @@
+{
+  "id": "auth-system",
+  "category": "Authentication",
+  "title": "User Authentication & Authorization",
+  "description": "Implement JWT-based authentication with OAuth 2.0 support, user registration, login, and session management",
+  "status": "verified",
+  "priority": 1,
+  "complexity": "moderate",
+  "dependencies": [
+    "database-schema"
+  ],
+  "createdAt": "2026-01-15T04:18:18.028Z",
+  "updatedAt": "2026-01-15T04:37:49.165Z",
+  "branchName": "master",
+  "descriptionHistory": [],
+  "startedAt": "2026-01-15T04:20:12.552Z"
+}

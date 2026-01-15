@@ -1,0 +1,15 @@
+{
+  "id": "api-rate-limits-ui",
+  "category": "UI",
+  "title": "Usage Dashboard & Limits",
+  "description": "Display API usage, rate limit status, and usage analytics with alerts for approaching limits",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "simple",
+  "dependencies": [
+    "dashboard-analytics",
+    "rate-limiting"
+  ],
+  "createdAt": "2026-01-15T04:18:18.043Z",
+  "updatedAt": "2026-01-15T04:18:18.043Z"
+}

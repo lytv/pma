@@ -1,0 +1,14 @@
+{
+  "id": "rice-scoring",
+  "category": "Core",
+  "title": "RICE Prioritization Framework",
+  "description": "Implement RICE scoring algorithm (Reach, Impact, Confidence, Effort) for feature prioritization with data visualization",
+  "status": "backlog",
+  "priority": 1,
+  "complexity": "moderate",
+  "dependencies": [
+    "user-story-generator"
+  ],
+  "createdAt": "2026-01-15T04:18:18.032Z",
+  "updatedAt": "2026-01-15T04:18:18.032Z"
+}

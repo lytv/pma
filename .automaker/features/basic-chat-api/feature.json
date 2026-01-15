@@ -1,0 +1,18 @@
+{
+  "id": "basic-chat-api",
+  "category": "API",
+  "title": "Basic Chat API Endpoints",
+  "description": "Create REST API endpoints for chat functionality with message history, conversation context, and OpenAPI documentation",
+  "status": "in_progress",
+  "priority": 1,
+  "complexity": "moderate",
+  "dependencies": [
+    "auth-system",
+    "rag-retrieval"
+  ],
+  "createdAt": "2026-01-15T04:18:18.031Z",
+  "updatedAt": "2026-01-15T04:20:13.473Z",
+  "branchName": "master",
+  "descriptionHistory": [],
+  "startedAt": "2026-01-15T04:20:13.197Z"
+}

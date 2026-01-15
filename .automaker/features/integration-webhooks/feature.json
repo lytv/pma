@@ -1,0 +1,14 @@
+{
+  "id": "integration-webhooks",
+  "category": "Integrations",
+  "title": "Custom Integration Webhooks",
+  "description": "Allow users to configure custom webhooks for external tool integrations and automated workflows",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "moderate",
+  "dependencies": [
+    "webhook-system"
+  ],
+  "createdAt": "2026-01-15T04:18:18.042Z",
+  "updatedAt": "2026-01-15T04:18:18.042Z"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "database-schema",
+  "category": "Database",
+  "title": "PostgreSQL Database Schema Design",
+  "description": "Create database schema for users, projects, conversations, features, and knowledge base documents with proper relationships and indexes",
+  "status": "verified",
+  "priority": 1,
+  "complexity": "simple",
+  "dependencies": [],
+  "createdAt": "2026-01-15T04:18:18.027Z",
+  "updatedAt": "2026-01-15T04:27:52.241Z",
+  "branchName": "master",
+  "descriptionHistory": [],
+  "startedAt": "2026-01-15T04:20:15.353Z"
+}

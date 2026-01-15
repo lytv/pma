@@ -1,0 +1,15 @@
+{
+  "id": "advanced-search",
+  "category": "Core",
+  "title": "Advanced Search & Filtering",
+  "description": "Implement full-text search across conversations, documents, and features with advanced filtering options",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "moderate",
+  "dependencies": [
+    "feature-backlog-ui",
+    "qdrant-migration"
+  ],
+  "createdAt": "2026-01-15T04:18:18.041Z",
+  "updatedAt": "2026-01-15T04:18:18.041Z"
+}

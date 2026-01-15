@@ -1,0 +1,17 @@
+{
+  "id": "feature-backlog-ui",
+  "category": "UI",
+  "title": "Feature Backlog Management UI",
+  "description": "Create UI for managing feature backlog with prioritization scores, filtering, sorting, and bulk operations",
+  "status": "in_progress",
+  "priority": 1,
+  "complexity": "moderate",
+  "dependencies": [
+    "rice-scoring"
+  ],
+  "createdAt": "2026-01-15T04:18:18.033Z",
+  "updatedAt": "2026-01-15T04:20:18.716Z",
+  "branchName": "master",
+  "descriptionHistory": [],
+  "startedAt": "2026-01-15T04:20:18.392Z"
+}

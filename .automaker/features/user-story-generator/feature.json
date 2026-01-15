@@ -1,0 +1,15 @@
+{
+  "id": "user-story-generator",
+  "category": "Core",
+  "title": "User Story Generator Agent",
+  "description": "Create agent that converts feature ideas into structured user stories with acceptance criteria using RAG for PM best practices",
+  "status": "backlog",
+  "priority": 1,
+  "complexity": "complex",
+  "dependencies": [
+    "conversation-memory",
+    "rag-retrieval"
+  ],
+  "createdAt": "2026-01-15T04:18:18.032Z",
+  "updatedAt": "2026-01-15T04:18:18.032Z"
+}

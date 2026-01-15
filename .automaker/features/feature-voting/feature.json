@@ -1,0 +1,15 @@
+{
+  "id": "feature-voting",
+  "category": "Core",
+  "title": "Feature Voting & Feedback",
+  "description": "Allow stakeholders to vote on features, provide feedback, and contribute to prioritization process",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "moderate",
+  "dependencies": [
+    "feature-backlog-ui",
+    "team-workspaces"
+  ],
+  "createdAt": "2026-01-15T04:18:18.043Z",
+  "updatedAt": "2026-01-15T04:18:18.043Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "unit-tests",
+  "category": "Testing",
+  "title": "Unit Test Suite (80% Coverage)",
+  "description": "Write comprehensive pytest unit tests for all API endpoints, agent logic, and utility functions",
+  "status": "backlog",
+  "priority": 2,
+  "complexity": "moderate",
+  "dependencies": [
+    "basic-chat-api",
+    "user-story-generator",
+    "rice-scoring"
+  ],
+  "createdAt": "2026-01-15T04:18:18.034Z",
+  "updatedAt": "2026-01-15T04:18:18.034Z"
+}

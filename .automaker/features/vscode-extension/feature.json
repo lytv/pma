@@ -1,0 +1,15 @@
+{
+  "id": "vscode-extension",
+  "category": "Integrations",
+  "title": "VS Code Extension",
+  "description": "Create VS Code extension for PM Agent features within IDE including user story generation and task management",
+  "status": "backlog",
+  "priority": 3,
+  "complexity": "complex",
+  "dependencies": [
+    "user-story-generator",
+    "feature-backlog-ui"
+  ],
+  "createdAt": "2026-01-15T04:18:18.039Z",
+  "updatedAt": "2026-01-15T04:18:18.039Z"
+}

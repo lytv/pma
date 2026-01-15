@@ -1,0 +1,14 @@
+{
+  "id": "moscow-prioritization",
+  "category": "Core",
+  "title": "MoSCoW Prioritization Method",
+  "description": "Add MoSCoW categorization (Must have, Should have, Could have, Won't have) with drag-and-drop interface",
+  "status": "backlog",
+  "priority": 2,
+  "complexity": "moderate",
+  "dependencies": [
+    "rice-scoring"
+  ],
+  "createdAt": "2026-01-15T04:18:18.032Z",
+  "updatedAt": "2026-01-15T04:18:18.032Z"
+}
